@@ -1,0 +1,16 @@
+{
+  "name": "apna-admin-backend",
+  "version": "1.0.0",
+  "description": "Standalone Admin Panel API for APNA Store (reuses the existing Railway MySQL database).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "mysql2": "^3.16.0"
+  }
+}
